@@ -1,7 +1,8 @@
-## Problem
+## Jemalloc in Rust on Windows
+### Problem
 The rust project uses crate requiring `tikv-jemalloc-sys` which is not compiling on windows well.
 
-## Solution
+### Solution
 You need build jemalloc via [VcPkg](https://github.com/microsoft/vcpkg)
 
 I use P:/vcpg as a vcpkg home
