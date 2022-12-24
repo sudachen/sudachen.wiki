@@ -1,4 +1,4 @@
-## Jemalloc in Rust on Windows
+# Jemalloc in Rust on Windows
 ### Problem
 The rust project uses crate requiring `tikv-jemalloc-sys` which is not compiling on windows well.
 
