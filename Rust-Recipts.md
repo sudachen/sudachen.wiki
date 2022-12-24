@@ -1,4 +1,4 @@
-# Jemalloc in Rust on Windows
+# tikv-jemalloc-sys on Windows
 
 **Problem**
 
