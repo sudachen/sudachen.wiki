@@ -1,4 +1,24 @@
-# tikv-jemalloc-sys on Windows
+# Pin rustc version/targets for the cargo project
+
+**Problem**
+
+The rust projects requires nightly toolchain, or specific rustc version.
+
+**Solution**
+
+You can pin rustc version, components and targets by using rust-toolchain.toml file
+
+```toml
+[toolchain]
+channel = "nightly-2020-07-10"
+components = [ "rustfmt", "rustc-dev" ]
+targets = [ "wasm32-unknown-unknown", "thumbv2-none-eabi" ]
+profile = "minimal"
+```
+
+https://rust-lang.github.io/rustup/overrides.html#the-toolchain-file
+
+# Compile tikv-jemalloc-sys on Windows
 
 **Problem**
 
