@@ -18,7 +18,7 @@ profile = "minimal"
 
 https://rust-lang.github.io/rustup/overrides.html#the-toolchain-file
 
-Another way to do it to use `rustup override set nightly-2020-07-10`
+Another way to do it is to use `rustup override set nightly-2020-07-10`
 
 # Compile tikv-jemalloc-sys on Windows
 
