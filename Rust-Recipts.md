@@ -20,6 +20,8 @@ https://rust-lang.github.io/rustup/overrides.html#the-toolchain-file
 
 Another way to do it is to use `rustup override set nightly-2020-07-10`
 
+https://rust-lang.github.io/rustup/overrides.html#directory-overrides
+
 # Compile tikv-jemalloc-sys on Windows
 
 **Problem**
