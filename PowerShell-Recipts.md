@@ -1,8 +1,8 @@
-# Install PwoerShell
+# Install PowerShell
 
 **Question**
 
-How to install pwoershell fast and yeasy
+How to install powershell fast and yeasy
 
 **Answer**
 
